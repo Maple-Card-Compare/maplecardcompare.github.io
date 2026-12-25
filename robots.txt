@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maple-card-compare.github.io/maplecardcompare.github.io/sitemap.xml
